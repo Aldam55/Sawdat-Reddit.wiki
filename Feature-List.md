@@ -25,3 +25,8 @@
 - Sign in and out as an existing user
 - Sign in as a demo user
 - User profile displays their posts and comments
+
+## Future Goals
+- Search Feature
+- AWS for posting images
+- Tags for posts
