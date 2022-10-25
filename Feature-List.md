@@ -1,6 +1,8 @@
 ## Posts
 - Create a post for other users to see
-- 
+- Read posts from other users
+- Edit your existing posts
+- Delete your posts
 
 ## Comments
 - Create a comment for a post
@@ -23,6 +25,3 @@
 - Sign in and out as an existing user
 - Sign in as a demo user
 - User profile displays their posts and comments
-
-## Stretch goals
-- Search feature to look for specific communities
