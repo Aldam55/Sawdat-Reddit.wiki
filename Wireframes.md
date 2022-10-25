@@ -6,3 +6,10 @@
 
 ## Log In
 ![image](https://user-images.githubusercontent.com/106426283/197842269-e153d8de-e27d-4fab-946f-24c6ea991f71.png)
+
+## Post Form
+![image](https://user-images.githubusercontent.com/106426283/197842710-b89d8d67-6877-4d38-ab26-eba027ebaf8f.png)
+
+## Post Page
+![image](https://user-images.githubusercontent.com/106426283/197843175-94359df6-b47a-4e59-aad5-1553ba988f88.png)
+
