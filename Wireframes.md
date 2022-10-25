@@ -13,3 +13,6 @@
 ## Post Page
 ![image](https://user-images.githubusercontent.com/106426283/197843175-94359df6-b47a-4e59-aad5-1553ba988f88.png)
 
+## Community Page
+![image](https://user-images.githubusercontent.com/106426283/197843613-1d1e231c-9bcc-4e53-b8ca-c391b7e62268.png)
+
